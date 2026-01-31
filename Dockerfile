@@ -28,7 +28,7 @@ RUN rm -rf /usr/share/nginx/html/*
 
 # Copy Angular build output
 # NOTE: angular-starter outputs to dist/angular-starter by default
-COPY --from=build /app/dist/angular-starter /usr/share/nginx/html
+COPY --from=build /app/dist/angular-starter/browser /usr/share/nginx/html
 
 # Copy custom nginx config (optional but recommended)
 COPY nginx.conf /etc/nginx/conf.d/default.conf
