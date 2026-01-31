@@ -27,8 +27,7 @@ spec:
       containers:
         - name: angular-starter
           image: sahil123.azurecr.io/angular-starter:v4
-          imagePullPolicy: Always
-
+          
           ports:
             - containerPort: 80
 
