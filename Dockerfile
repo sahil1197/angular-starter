@@ -15,6 +15,9 @@ COPY . .
 # Build production app
 RUN npm run build -- --configuration production
 
+ls dist
+
+
 # =========================
 # Stage 2: Serve with Nginx
 # =========================
