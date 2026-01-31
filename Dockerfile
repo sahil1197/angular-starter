@@ -7,7 +7,7 @@ WORKDIR /app
 
 # Install dependencies
 COPY package*.json ./
-RUN RUN npm ci --legacy-peer-deps
+RUN  npm ci --legacy-peer-deps
 
 # Copy source
 COPY . .
