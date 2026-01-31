@@ -26,7 +26,7 @@ spec:
     spec:
       containers:
         - name: angular-starter
-          image: sahil123.azurecr.io/angular-starter:v2
+          image: sahil123.azurecr.io/angular-starter:v3
           imagePullPolicy: Always
 
           ports:
