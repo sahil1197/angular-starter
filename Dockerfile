@@ -15,7 +15,7 @@ COPY . .
 # Build production app
 RUN npm run build -- --configuration production
 
-ls dist
+RUN ls dist
 
 
 # =========================
