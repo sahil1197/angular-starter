@@ -15,6 +15,9 @@ serviceAccount:
   create: true
   name: ""
 
+ingress:
+  enabled: false
+
 resources:
   requests:
     cpu: 100m
