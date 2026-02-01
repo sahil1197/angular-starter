@@ -3,9 +3,9 @@ namespace: angular-starter
 replicaCount: 2
 
 image:
-  repository: youracr.azurecr.io/angular-starter
+  repository: sahil123.azurecr.io/angular-starter
   pullPolicy: Always
-  tag: ""   # overridden by pipeline (e.g. BuildId)
+  tag: "v4"   
 
 service:
   type: ClusterIP
