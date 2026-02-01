@@ -15,6 +15,9 @@ serviceAccount:
   create: true
   name: ""
 
+autoscaling:
+  enabled: false
+
 ingress:
   enabled: false
 
