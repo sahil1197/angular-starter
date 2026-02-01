@@ -11,6 +11,10 @@ service:
   type: ClusterIP
   port: 80
 
+serviceAccount:
+  create: true
+  name: ""
+
 resources:
   requests:
     cpu: 100m
